@@ -1,0 +1,9 @@
+{
+  "symbol": "AAPL",
+  "source": "https://raw.githubusercontent.com/plotly/datasets/master/finance-charts-apple.csv",
+  "source_column": "AAPL.Adjusted",
+  "rows": 506,
+  "start": "2015-02-17",
+  "end": "2017-02-16",
+  "source_sha256": "24c7604edfd5afe862ddb9f9535e2fd7351f43711bfc442bca52055e15e37bcd"
+}

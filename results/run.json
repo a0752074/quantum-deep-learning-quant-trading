@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "cost_bps": 10.0,
+  "input_path": "/workspace/scratch/f2d896095786/quantum-market-guard/data/aapl.csv",
+  "input_sha256": "ab161d300d71ac30d78557d329e933139706fc3cd2c04323282946d9a3f47cb9",
+  "train_rows": 343,
+  "test_rows": 149,
+  "purged_rows": 2,
+  "last_training_label_date": "2016-07-13",
+  "first_test_signal_date": "2016-07-14",
+  "first_execution_date": "2016-07-15",
+  "final_evaluation_date": "2017-02-16",
+  "volatility_threshold": 0.014559552134978403,
+  "execution": "signal at t close; execute t+1 close; earn t+1 to t+2",
+  "cash_return": 0.0,
+  "final_liquidation": true,
+  "versions": {
+    "qiskit": "2.6.2",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}
